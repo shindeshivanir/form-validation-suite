@@ -1,0 +1,17 @@
+{
+  "name": "form-validation-suite",
+  "version": "1.0.0",
+  "description": "Playwright test suite for form validation and error message testing using JavaScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "javascript", "form-validation", "error-messages", "automation"],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
